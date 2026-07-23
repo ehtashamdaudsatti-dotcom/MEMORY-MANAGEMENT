@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.container h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 30px;
+  color: #38bdf8;
+  text-shadow: 0 0 20px rgba(56, 189, 248, .5);
+}
+
+.card {
+  background: rgba(255,255,255,.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 15px 40px rgba(0,0,0,.3);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0,0,0,.45);
+}
+
+.card h2 {
+  text-align: center;
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  margin-bottom: 18px;
+  font-size: 16px;
+  background: rgba(255,255,255,.12);
+  color: white;
+}
+
+input::placeholder {
+  color: #ddd;
+}
+
+input:focus {
+  border: 2px solid #38bdf8;
+  box-shadow: 0 0 15px #38bdf8;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg,#0ea5e9,#2563eb);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.03);
+  background: linear-gradient(135deg,#0284c7,#1d4ed8);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+thead {
+  background: #0284c7;
+}
+
+th {
+  padding: 15px;
+  color: white;
+}
+
+td {
+  padding: 14px;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background: rgba(255,255,255,.08);
+}
+
+tbody tr:nth-child(odd) {
+  background: rgba(255,255,255,.03);
+}
+
+tbody tr:hover {
+  background: rgba(56,189,248,.25);
+}
+
+@media(max-width:768px){
+
+.container{
+width:95%;
+}
+
+.container h1{
+font-size:28px;
+}
+
+.card{
+padding:18px;
+}
+
+table{
+display:block;
+overflow-x:auto;
+}
+
+button{
+font-size:15px;
+}
+
+}
