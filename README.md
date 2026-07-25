@@ -16,7 +16,7 @@ The simulator allows users to enter memory size and process sizes, then visualiz
 * MFT Memory Allocation Simulation
 * MVT Memory Allocation Simulation
 * Interactive User Interface
-* Process Allocation Table
+* Process Allocation Tableok
 * Internal Fragmentation Calculation
 * Remaining Memory Display
 * React Frontend
